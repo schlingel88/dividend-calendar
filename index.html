@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Dividend calendar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231e5c45'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">Personal calculator</p>
+    <h1>Dividend calendar</h1>
+    <p class="lede" id="window-label">December 2026 to November 2027</p>
+  </header>
+
+  <main>
+    <!-- Shown only if the browser blocks data/dividends.json (common when the file is double-clicked). -->
+    <section id="load-error" class="panel error" hidden>
+      <h2>The dividend list did not load</h2>
+      <p>
+        The research lives in <code>data/dividends.json</code>. Opening this HTML file
+        by double-clicking it often blocks that file. From this project folder, run:
+      </p>
+      <pre>python3 -m http.server 8000</pre>
+      <p>Then open <a href="http://localhost:8000">http://localhost:8000</a>.</p>
+    </section>
+
+    <p id="disclaimer" class="disclaimer" hidden></p>
+
+    <section id="summary" class="summary" hidden aria-live="polite"></section>
+
+    <section id="calendar-section" hidden>
+      <div class="section-head">
+        <h2>Month by month</h2>
+        <p>Each line is the per-share amount times the shares you typed. Canadian and U.S. dollars are never added together.</p>
+      </div>
+      <ul class="legend" id="legend"></ul>
+      <div id="calendar" class="months"></div>
+    </section>
+
+    <section id="holdings-section" hidden>
+      <div class="section-head">
+        <h2>Your holdings</h2>
+        <p>
+          Share counts start at zero. They are saved only in this browser
+          (localStorage) and are not written into the project files.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <button type="button" id="export-button">Export share counts</button>
+        <button type="button" id="import-button">Import share counts</button>
+        <input id="import-file" type="file" accept="application/json,.json" hidden>
+        <button type="button" id="clear-button">Clear share counts</button>
+        <button type="button" id="restore-button" hidden>Put hidden tickers back</button>
+      </div>
+      <p id="backup-message" class="hint" role="status"></p>
+
+      <div class="table-wrap">
+        <table class="holdings" id="holdings">
+          <thead>
+            <tr>
+              <th>Holding</th>
+              <th>Pays</th>
+              <th>Per share</th>
+              <th>Shares</th>
+              <th>This window</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="holdings-body"></tbody>
+        </table>
+      </div>
+
+      <details class="add-box">
+        <summary>Add a ticker that is not in the list</summary>
+        <form id="add-form">
+          <div class="form-grid">
+            <label>Ticker
+              <input name="ticker" required maxlength="20" placeholder="EXAMPLE.TO" autocomplete="off">
+            </label>
+            <label>Name
+              <input name="name" required maxlength="80" placeholder="Example Inc." autocomplete="off">
+            </label>
+            <label>Exchange
+              <input name="exchange" maxlength="40" placeholder="TSX" autocomplete="off">
+            </label>
+            <label>Currency
+              <select name="currency">
+                <option value="CAD">CAD</option>
+                <option value="USD">USD</option>
+              </select>
+            </label>
+            <label>How often
+              <select name="frequency">
+                <option value="monthly">Monthly</option>
+                <option value="quarterly" selected>Quarterly</option>
+                <option value="semi-annual">Semi-annual</option>
+                <option value="annual">Annual</option>
+                <option value="irregular">Irregular</option>
+                <option value="none">No distribution</option>
+              </select>
+            </label>
+            <label>Amount per share
+              <input name="amount" type="number" min="0" step="any" inputmode="decimal" value="0">
+            </label>
+          </div>
+          <label class="check">
+            <input name="pays" type="checkbox" checked>
+            This ticker pays a cash distribution
+          </label>
+          <fieldset>
+            <legend>Months you expect a payment, inside this 12-month window</legend>
+            <div id="month-checks" class="month-checks"></div>
+          </fieldset>
+          <button type="submit">Add ticker</button>
+          <p id="add-message" class="hint" role="status"></p>
+        </form>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nothing on this page is uploaded. Export a backup if you want a copy of your share counts.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

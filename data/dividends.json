@@ -1,0 +1,598 @@
+{
+  "as_of": "2026-12-08",
+  "window_start": "2026-12",
+  "window_end": "2027-11",
+  "tickers": [
+    {
+      "ticker": "ENB.TO",
+      "name": "Enbridge Inc.",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": true,
+      "frequency": "quarterly",
+      "latest_amount": 1.0,
+      "latest_ex_date": "2027-02-16",
+      "latest_pay_date": "2027-03-01",
+      "payments": [
+        {
+          "month": "2026-12",
+          "amount": 0.97,
+          "ex_date": "2026-11-13",
+          "pay_date": "2026-12-01",
+          "kind": "paid"
+        },
+        {
+          "month": "2027-03",
+          "amount": 1.0,
+          "ex_date": "2027-02-16",
+          "pay_date": "2027-03-01",
+          "kind": "declared"
+        },
+        {
+          "month": "2027-06",
+          "amount": 1.0,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-09",
+          "amount": 1.0,
+          "kind": "projected"
+        }
+      ],
+      "source": "https://www.enbridge.com/media-center/news/details?id=123896",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Quarterly, in Canadian dollars. C$0.97 was paid on 1 Dec 2026 (ex-dividend 13 Nov 2026), from Enbridge's own dividend table. On 2 Dec 2026 the company declared a raise to C$1.00, payable 1 Mar 2027 to holders of record on 16 Feb 2027, and said the 2027 quarterly rate is C$1.00. June and September 2027 are not individually declared yet. Enbridge usually pays on the first of March, June, September and December."
+    },
+    {
+      "ticker": "ABX.TO",
+      "name": "Barrick Mining Corporation",
+      "exchange": "TSX",
+      "currency": "USD",
+      "pays": true,
+      "frequency": "quarterly",
+      "latest_amount": 0.175,
+      "latest_ex_date": "2026-11-30",
+      "latest_pay_date": "2026-12-15",
+      "payments": [
+        {
+          "month": "2026-12",
+          "amount": 0.175,
+          "ex_date": "2026-11-30",
+          "pay_date": "2026-12-15",
+          "kind": "declared"
+        },
+        {
+          "month": "2027-03",
+          "amount": 0.175,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-06",
+          "amount": 0.175,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-09",
+          "amount": 0.175,
+          "kind": "projected"
+        }
+      ],
+      "source": "https://www.barrick.com/investors/shares-and-dividends/default.aspx",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Declared in U.S. dollars, including on the Toronto listing. The latest dividend is US$0.175, record date 30 Nov 2026, payable 15 Dec 2026. The three dividends before that were also US$0.175, but the March 2026 dividend was US$0.42, so a later quarter can be higher if Barrick adds a performance amount. March, June and September 2027 repeat the latest amount and are not declared yet. A Canadian broker may convert the cash into Canadian dollars."
+    },
+    {
+      "ticker": "AG.TO",
+      "name": "First Majestic Silver Corp.",
+      "exchange": "TSX",
+      "currency": "USD",
+      "pays": true,
+      "frequency": "quarterly",
+      "latest_amount": 0.0142,
+      "latest_ex_date": "2026-11-16",
+      "latest_pay_date": "2026-11-30",
+      "payments": [
+        {
+          "month": "2027-03",
+          "amount": 0.0142,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-05",
+          "amount": 0.0142,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-08",
+          "amount": 0.0142,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-11",
+          "amount": 0.0142,
+          "kind": "projected"
+        }
+      ],
+      "source": "https://www.firstmajestic.com/investors/dividends/",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Declared in U.S. dollars. The latest dividend is US$0.0142, record date 16 Nov 2026, paid 30 Nov 2026. The company's policy targets about 2% of net quarterly revenue, so the amount changes every quarter. 2026 cash was paid in March, May, August and November. Those months are repeated here for 2027 and are not declared yet. A Canadian broker may convert the cash into Canadian dollars. Some Toronto quote pages show a Canadian-dollar equivalent; this file uses the U.S. dollar amount from the company."
+    },
+    {
+      "ticker": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "exchange": "NYSE Arca",
+      "currency": "USD",
+      "pays": true,
+      "frequency": "monthly",
+      "latest_amount": 0.323116,
+      "latest_ex_date": "2026-12-01",
+      "latest_pay_date": "2026-12-04",
+      "payments": [
+        {
+          "month": "2026-12",
+          "amount": 0.323116,
+          "ex_date": "2026-12-01",
+          "pay_date": "2026-12-04",
+          "kind": "paid"
+        },
+        {
+          "month": "2026-12",
+          "amount": 0.323116,
+          "ex_date": "2026-12-18",
+          "pay_date": "2026-12-23",
+          "kind": "unverified"
+        },
+        {
+          "month": "2027-02",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-03",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-04",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-05",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-06",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-07",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-08",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-09",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-10",
+          "amount": 0.323116,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-11",
+          "amount": 0.323116,
+          "kind": "projected"
+        }
+      ],
+      "source": "https://www.ishares.com/us/products/314116/ishares-0-3-month-treasury-bond-etf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Pays monthly in U.S. dollars. iShares' own table shows US$0.323116 with ex-date and record date 1 Dec 2026, paid 4 Dec 2026. There is no January ex-date: January's distribution is paid in mid-December. A second December date (ex 18 Dec 2026, pay 23 Dec 2026) was on the iShares schedule, but the amount was not declared as of 8 Dec 2026, so that line reuses the 1 Dec amount and is marked unverified. Later months also reuse US$0.323116. The real amount moves with Treasury bill rates and the number of days in the period. There is sometimes an extra year-end payment for U.S. tax reasons; it is not assumed here."
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": "2024-08-07",
+      "latest_pay_date": "2024-09-01",
+      "payments": [],
+      "source": "https://www.intc.com/news-events/press-releases/detail/1704/intel-reports-second-quarter-2024-financial-results",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Dividend suspended. On 1 Aug 2024 Intel said it was suspending the dividend starting in the fourth quarter of 2024. The last payment was US$0.125 on 1 Sep 2024 (ex-dividend 7 Aug 2024). A dividend-history check dated 7 Dec 2026 still showed no later payment, and Intel's dividends-and-buybacks page listed buybacks only. Some data sites still print a future US$0.125; that is an old estimate, not a declared dividend."
+    },
+    {
+      "ticker": "DKNG",
+      "name": "DraftKings Inc.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://stockanalysis.com/stocks/dkng/dividend/",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No dividend history. StockAnalysis, last checked 3 Dec 2026, shows no dividend for DraftKings."
+    },
+    {
+      "ticker": "SILJ",
+      "name": "Amplify Junior Silver Miners ETF",
+      "exchange": "NYSE Arca",
+      "currency": "USD",
+      "pays": true,
+      "frequency": "annual",
+      "latest_amount": 0.5541,
+      "latest_ex_date": "2025-12-29",
+      "latest_pay_date": "2025-12-30",
+      "payments": [
+        {
+          "month": "2026-12",
+          "amount": 0.5541,
+          "kind": "unverified"
+        }
+      ],
+      "source": "https://stockanalysis.com/etf/silj/dividend/",
+      "as_of": "2026-12-08",
+      "status": "unverified",
+      "notes": "Amplify has paid once a year, in late December. The last confirmed payment was US$0.5541 on 30 Dec 2025 (ex-dividend 29 Dec 2025). The 2026 amount was not declared as of 8 Dec 2026, so this line is unverified and simply repeats last year. Year-end amounts have jumped around: about US$0.72 in 2024 and under one cent in 2023."
+    },
+    {
+      "ticker": "SGDM",
+      "name": "Sprott Gold Miners ETF",
+      "exchange": "NYSE Arca",
+      "currency": "USD",
+      "pays": true,
+      "frequency": "annual",
+      "latest_amount": 0.72696,
+      "latest_ex_date": "2025-12-18",
+      "latest_pay_date": "2025-12-22",
+      "payments": [
+        {
+          "month": "2026-12",
+          "amount": 0.42,
+          "ex_date": "2026-12-17",
+          "pay_date": "2026-12-21",
+          "kind": "estimate"
+        }
+      ],
+      "source": "https://api.sprott.com/media/gd4eydrl/sprott-etfs-2026-estimated-year-end-distributions.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Pays once a year, in December, in U.S. dollars. The last paid distribution was US$0.72696 on 22 Dec 2025 (ex-dividend 18 Dec 2025). Sprott's estimate as of 31 Oct 2026 was US$0.42 of ordinary income per share, ex-dividend 17 Dec 2026, payable 21 Dec 2026. Sprott said the estimate can change, and that much of this ordinary-income figure comes from tax adjustments on foreign holdings rather than a normal mining dividend. The calendar uses the US$0.42 estimate, not last year's higher payment."
+    },
+    {
+      "ticker": "AGQ",
+      "name": "ProShares Ultra Silver",
+      "exchange": "NYSE Arca",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.proshares.com/our-etfs/leveraged-and-inverse/agq",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No distribution. ProShares' fund page says this fund has not made any distributions. AGQ targets 2x the daily move of silver futures. It does not hold silver bars."
+    },
+    {
+      "ticker": "PHYS",
+      "name": "Sprott Physical Gold Trust",
+      "exchange": "NYSE American",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://sprott.com/media/bjsdfsem/phys-annual-information-form.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Same trust as PHYS.TO. Sprott's annual information form dated 13 Mar 2026 says the trust does not anticipate regular cash distributions. If it allocates income or capital gains, it generally issues extra units and then consolidates them, so the number of units you hold does not change and you do not receive cash. This line is the U.S. listing."
+    },
+    {
+      "ticker": "PHYS.TO",
+      "name": "Sprott Physical Gold Trust",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://sprott.com/media/bjsdfsem/phys-annual-information-form.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Same trust as PHYS. This is the Toronto listing, traded in Canadian dollars. Sprott's annual information form dated 13 Mar 2026 says the trust does not anticipate regular cash distributions. Any year-end allocation is generally paid in extra units that are immediately consolidated, not in cash. The trust's documents say a cash distribution, if one were ever paid, would be calculated in U.S. dollars."
+    },
+    {
+      "ticker": "PLG",
+      "name": "Platinum Group Metals Ltd.",
+      "exchange": "NYSE American",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.macrotrends.net/stocks/charts/PLG/platinum-group-metals/dividend-yield-history",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No dividend found. A market-data history showed a trailing payout of US$0.00 as of 18 Sep 2026. Platinum Group Metals is a development-stage miner. This entry is the NYSE American listing. The company is also listed in Canada and no dividend was found there either."
+    },
+    {
+      "ticker": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "exchange": "Cboe BZX",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
+      "as_of": "2026-12-08",
+      "status": "unverified",
+      "notes": "No distribution was found as of 8 Dec 2026, so nothing is on the calendar. The prospectus dated 1 Apr 2026 says the fund ordinarily pays net investment income at least annually, and realized capital gains annually, if there are any. A late-December distribution is still possible. Check Roundhill before counting on cash. This is an equity ETF, not a bullion fund."
+    },
+    {
+      "ticker": "MU.TO",
+      "name": "Micron CDR (CAD hedged)",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": true,
+      "frequency": "quarterly",
+      "latest_amount": 0.006453,
+      "latest_ex_date": "2026-10-14",
+      "latest_pay_date": "2026-11-05",
+      "payments": [
+        {
+          "month": "2027-01",
+          "amount": 0.006453,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-04",
+          "amount": 0.006453,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-07",
+          "amount": 0.006453,
+          "kind": "projected"
+        },
+        {
+          "month": "2027-11",
+          "amount": 0.006453,
+          "kind": "projected"
+        }
+      ],
+      "source": "https://cdr.cibc.com/documents/corporate-actions/2305/en/mu-dividend-final.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "This is a CIBC Canadian depositary receipt linked to Micron Technology (NASDAQ: MU), hedged to Canadian dollars. It is not a U.S. Micron share. Micron's dividend was US$0.15 per share. CIBC's final notice dated 28 Oct 2026 converted that into C$0.006453 per receipt, ex-date 14 Oct 2026, paid 5 Nov 2026. The Canadian amount changes with the receipt ratio and the exchange rate. The months here follow the 2026 pay dates (21 Jan, 22 Apr, 28 Jul, 5 Nov) and are not declared yet."
+    },
+    {
+      "ticker": "DSV.TO",
+      "name": "Discovery Mining Ltd.",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.otcmarkets.com/stock/DSVSF/security",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No dividend. Formerly Discovery Silver Corp.; the company changed its name to Discovery Mining Ltd. in 2026. The OTC Markets profile, verified by the company, lists no dividends. TipRanks also showed no dividend as of 1 Dec 2026."
+    },
+    {
+      "ticker": "HOU.TO",
+      "name": "BetaPro Crude Oil Leveraged Daily Bull ETF",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://betapro.ca/wp-content/uploads/2026/09/HOU-EN-IR2026.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No distribution on record. This is a 2x daily oil ETF. Its interim report for the six months ended 30 Jun 2026 shows no distributions for 2021 through the first half of 2026. TMX showed no dividend history on 7 Dec 2026. The manager can still declare a special distribution."
+    },
+    {
+      "ticker": "HSLV.TO",
+      "name": "Highlander Silver Corp.",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.sec.gov/Archives/edgar/data/2013223/000121390026036688/ea028255801ex99-1.htm",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No dividend planned. Highlander Silver's annual information form dated 30 Mar 2026 says the company does not intend to declare or pay cash dividends in the foreseeable future and plans to keep earnings in the business. The shares also trade on NYSE American as HSLV."
+    },
+    {
+      "ticker": "HSAV.TO",
+      "name": "Global X Cash Maximizer ETF",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.globalx.ca/product/hsav",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No regular distribution. Global X says HSAV is not currently expected to make regular distributions. Interest stays inside the fund and shows up in the unit price. The annual report for the year ended 31 Dec 2025 says the ETF did not make any distributions in 2024 or 2025. A special distribution is still possible at the manager's discretion."
+    },
+    {
+      "ticker": "KILO.B.TO",
+      "name": "Purpose Gold Bullion Fund",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": "2020-12-24",
+      "latest_pay_date": "2021-01-08",
+      "payments": [],
+      "source": "https://www.purposeinvest.com/funds/Purpose-gold-bullion-fund/performance",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No current cash distribution. Purpose's published history for the Gold Bullion Fund shows one cash payment, C$0.4100, paid 8 Jan 2021 (ex-date 24 Dec 2020), and nothing later on that table. KILO.B is a Canadian-dollar series of that fund. Gold bullion itself does not pay interest. A year-end distribution is still at the manager's discretion, but none is on the recent record."
+    },
+    {
+      "ticker": "GLDU.TO",
+      "name": "BetaPro Gold Bullion 2x Daily Bull ETF",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://decodeetf.com/etf/GLDU.TO",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No cash distribution. This is a 2x daily gold ETF. A fund review updated around 30 Nov 2026 lists the distribution yield as none and says the fund does not make cash distributions. The return shows up in the unit price. The manager can still declare a special distribution."
+    },
+    {
+      "ticker": "MNT.TO",
+      "name": "Royal Canadian Mint Canadian Gold Reserves",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://reserves.mint.ca/Tsx_Gold/",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Not a dividend product. This is an exchange-traded receipt for physical gold held at the Royal Canadian Mint. The Mint's page describes ownership of bullion and a monthly option to redeem for gold or cash. That redemption is not a distribution. A quote page showed a 0.00% yield as of mid-November 2026."
+    },
+    {
+      "ticker": "MNS.TO",
+      "name": "Royal Canadian Mint Canadian Silver Reserves",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://reserves.mint.ca/Tsx_Silver/",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "Not a dividend product. This is an exchange-traded receipt for physical silver held at the Royal Canadian Mint (a U.S. dollar line also trades as MNS.U). Holders can redeem for silver or cash on the Mint's monthly schedule. That redemption is not a distribution."
+    },
+    {
+      "ticker": "NNRG.TO",
+      "name": "Ninepoint Energy Fund",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": true,
+      "frequency": "irregular",
+      "latest_amount": 0.22236,
+      "latest_ex_date": "2026-02-27",
+      "latest_pay_date": "2026-03-06",
+      "payments": [
+        {
+          "month": "2027-01",
+          "amount": 0.10815,
+          "kind": "unverified"
+        }
+      ],
+      "source": "https://ca.investing.com/etfs/nnrg-dividends",
+      "as_of": "2026-12-08",
+      "status": "unverified",
+      "notes": "Cash distributions have been irregular, so this January line is unverified. Market-data history shows C$0.22236 paid 6 Mar 2026 (ex-date 27 Feb 2026) and, before that, C$0.10815 paid 8 Jan 2026. The calendar repeats that January cash amount only as a placeholder. Do not budget Ninepoint's November 2026 capital-gains estimate of about C$14.53 per unit (record date 31 Dec 2026). Ninepoint said that amount is reinvested in new units which are immediately consolidated. It is not cash. Extra cash distributions have also appeared with little warning, so a payment can show up that is not on this calendar."
+    },
+    {
+      "ticker": "TUD.VN",
+      "name": "Tudor Gold Corp.",
+      "exchange": "TSXV",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20260326/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_2353797.pdf",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No dividend. Tudor Gold's annual information form dated 25 Mar 2026 says no dividends were declared in the three most recent financial years and none are expected in the immediate future, because cash is being used to grow the business. The TSX Venture symbol is TUD. TUD.VN is the same listing."
+    },
+    {
+      "ticker": "BTCX.U.TO",
+      "name": "CI Galaxy Bitcoin ETF (US$)",
+      "exchange": "TSX",
+      "currency": "USD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://www.cifinancial.com/ci-gam/ca/en/newsroom/press-releases/ci-global-asset-management-announces-additional-reinvested-distributions-20251231.html",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No regular cash distribution. Bitcoin does not pay interest. On 31 Dec 2025 CI announced a reinvested distribution of US$0.0048 per BTCX.U unit (about 0.03%). It was not paid in cash: the units were reinvested and immediately consolidated, so the unit count did not change. A fund profile checked 4 Dec 2026 still listed no cash distribution."
+    },
+    {
+      "ticker": "BTCX.B.TO",
+      "name": "CI Galaxy Bitcoin ETF (CAD unhedged)",
+      "exchange": "TSX",
+      "currency": "CAD",
+      "pays": false,
+      "frequency": "none",
+      "latest_amount": null,
+      "latest_ex_date": null,
+      "latest_pay_date": null,
+      "payments": [],
+      "source": "https://decodeetf.com/etf/BTCX.U.TO",
+      "as_of": "2026-12-08",
+      "status": "verified",
+      "notes": "No regular cash distribution. This is the Canadian-dollar unhedged series of the same CI Galaxy Bitcoin ETF as BTCX.U. A fund profile checked 4 Dec 2026 says the ETF does not make cash distributions. CI's 31 Dec 2025 reinvested-distribution notice listed BTCX.U and did not list BTCX.B. That BTCX.U amount was consolidated, not paid in cash."
+    }
+  ]
+}

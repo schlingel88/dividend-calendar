@@ -1,0 +1,351 @@
+/* Simple, phone-friendly layout. No external fonts, so the page works offline. */
+
+:root {
+  --bg: #f3f0e8;
+  --paper: #fffcf7;
+  --ink: #1c2430;
+  --muted: #5c6770;
+  --line: #e3dcd0;
+  --green: #1e5c45;
+  --green-soft: #e6f3ec;
+  --gold: #8a6232;
+  --amber-bg: #fff4dc;
+  --amber: #6d4c00;
+  --blue-bg: #e7f0f8;
+  --blue: #1d4e72;
+  --silent: #5c6560;
+  --silent-bg: #f0efeb;
+  --danger: #8c2f2f;
+  --shadow: 0 1px 2px rgba(40, 32, 20, 0.05), 0 10px 28px rgba(40, 32, 20, 0.06);
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+main, .site-header, footer {
+  width: min(1080px, calc(100% - 32px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.site-header { padding: 28px 0 8px; }
+
+.eyebrow {
+  margin: 0;
+  color: var(--gold);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 4px 0 0;
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+h2 { margin: 0 0 4px; font-size: 1.25rem; }
+
+.lede, .section-head p, footer p { color: var(--muted); }
+
+.disclaimer {
+  margin: 16px 0;
+  padding: 12px 14px;
+  background: var(--amber-bg);
+  color: var(--amber);
+  border-radius: 12px;
+}
+
+.summary {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.card, .month, .panel, .add-box, .holdings {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card { padding: 16px; }
+
+.card .label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.card .figure {
+  margin: 4px 0 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.card .fine, .hint { color: var(--muted); font-size: 0.9rem; }
+
+.card.next .figure { font-size: 1.25rem; }
+
+.section-head { margin: 8px 0 12px; }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.months {
+  display: grid;
+  gap: 12px;
+}
+
+.month { padding: 14px 14px 8px; }
+
+.month header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 8px;
+}
+
+.month h3 { margin: 0 0 8px; font-size: 1.05rem; }
+
+.month-totals {
+  margin: 0 0 8px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.pay-list { list-style: none; margin: 0; padding: 0 0 8px; }
+
+.pay-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0ebe3;
+}
+
+.pay-list li:last-child { border-bottom: 0; }
+
+.pay-list .who { font-weight: 650; }
+
+.pay-list .meta { color: var(--muted); font-size: 0.85rem; }
+
+.pay-list .cash { font-variant-numeric: tabular-nums; text-align: right; }
+
+.pay-list li.zero { opacity: 0.55; }
+
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  vertical-align: 1px;
+}
+
+.badge.paid { background: var(--silent-bg); color: var(--silent); }
+.badge.declared { background: var(--green-soft); color: var(--green); }
+.badge.projected { background: var(--blue-bg); color: var(--blue); }
+.badge.estimate, .badge.unverified { background: var(--amber-bg); color: var(--amber); }
+.badge.custom { background: var(--green-soft); color: var(--green); }
+.badge.none { background: var(--silent-bg); color: var(--silent); }
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover { border-color: var(--green); }
+
+button.primary, form button[type="submit"] {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+
+button.quiet { background: transparent; }
+
+.table-wrap { overflow-x: auto; margin-top: 8px; }
+
+.holdings {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.holdings th, .holdings td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.holdings th {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.holdings tr.silent { background: var(--silent-bg); color: var(--silent); }
+
+.ticker { font-weight: 750; }
+
+.sub { display: block; color: var(--muted); font-size: 0.85rem; font-weight: 400; }
+
+.holdings tr.silent .sub { color: var(--silent); }
+
+input[type="number"], input[type="text"], select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+
+.shares { width: 7.5rem; }
+
+.notes { margin-top: 6px; }
+
+.notes summary { cursor: pointer; color: var(--green); }
+
+.notes p { margin: 8px 0; }
+
+.add-box { margin: 18px 0 28px; padding: 12px 16px 16px; }
+
+.add-box summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+
+.form-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+label { display: grid; gap: 4px; font-size: 0.9rem; }
+
+.check { display: flex; align-items: center; gap: 8px; margin: 12px 0; }
+
+.check input { width: auto; min-height: 0; }
+
+fieldset {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 0 0 12px;
+}
+
+.month-checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 6px 12px;
+}
+
+.month-checks label { display: flex; align-items: center; gap: 8px; }
+
+.error { padding: 16px; margin-top: 16px; }
+
+pre {
+  background: #1c2430;
+  color: #f4f0e6;
+  padding: 12px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+footer { padding: 8px 0 36px; }
+
+:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+}
+
+@media (min-width: 760px) {
+  .summary { grid-template-columns: 1fr 1fr 1.3fr; }
+  .form-grid { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+@media (min-width: 900px) {
+  .months { grid-template-columns: 1fr 1fr; }
+}
+
+/* On a phone, each holding becomes a small card instead of a wide table. */
+@media (max-width: 720px) {
+  h1 { font-size: 1.7rem; }
+
+  .holdings { min-width: 0; box-shadow: none; border: 0; background: transparent; }
+  .holdings thead { display: none; }
+  .holdings tbody { display: grid; gap: 12px; }
+
+  .holdings tr {
+    display: block;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 8px 12px;
+  }
+
+  .holdings td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border: 0;
+    padding: 8px 0;
+  }
+
+  .holdings td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .holdings td.holding::before,
+  .holdings td.notes::before,
+  .holdings td.actions::before { content: none; }
+
+  .holdings td.notes,
+  .holdings td.holding,
+  .holdings td.actions { display: block; }
+
+  .shares { width: 8rem; }
+
+  .month header { display: block; }
+  .month-totals { text-align: left; }
+}
